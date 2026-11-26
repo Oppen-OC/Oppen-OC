@@ -24,10 +24,11 @@ I build data pipelines end to end (batch and streaming ingestion, modelling, dat
 - **[RAG-TEND-TFG](https://github.com/Oppen-OC/RAG-TEND-TFG)** — Bachelor's thesis. Scrapes Spanish public tenders and extracts 47 structured fields with RAG + Llama 3.3 into SQL Server for analytics.
 - **[finanzas](https://github.com/Oppen-OC/finanzas)** — Local-first personal finance ledger for Spanish bank exports: idempotent import, LLM-written categorisation rules, metrics and scenarios. FastAPI + SQLite + htmx.
 - **[enterprise-rag-ragas](https://github.com/Oppen-OC/enterprise-rag-ragas)** — RAG over a technical PDF with tables, fully local with Ollama. Hybrid retrieval in Qdrant (dense + BM25 fused with RRF) and a Ragas evaluation that showed the retriever, not the generator, was the bottleneck. Chainlit chat with citations, tests and CI.
+- **[movie-genre-nlp](https://github.com/Oppen-OC/movie-genre-nlp)** — Multi-label genre classification of film synopses (18 genres). Naive Bayes, TF-IDF logistic regression and a fine-tuned RoBERTa compared under one reproducible protocol (fixed-seed split, threshold tuned on validation, metrics on a held-out set) against a trivial baseline. Tests and CI.
 
 ## Stack
 
 - **Languages:** Python, SQL, C, Bash
 - **Data engineering:** Spark (Structured Streaming), dbt, DuckDB, Polars, pandas, PostgreSQL, AWS Redshift, Delta Lake, Debezium, Redis Streams, SQL Server
-- **ML / AI:** XGBoost, LightGBM, Optuna, MLflow, DVC, LangChain, RAG, Qdrant, Ragas
+- **ML / AI:** scikit-learn, PyTorch, Hugging Face Transformers, XGBoost, LightGBM, Optuna, MLflow, DVC, LangChain, RAG, Qdrant, Ragas
 - **Platforms & tooling:** Docker, GitHub Actions, Databricks, FastAPI, Django, Streamlit
